@@ -1,4 +1,4 @@
-# Lunber room
+# Lumber room
 
 **lumber-room** is a carefully neglected place for experiments, prototypes,
 half-serious tools, and projects that may become useful the moment everyone
